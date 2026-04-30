@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cesta Dia das Mães 💐 Presente Especial</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════ ANNOUNCEMENT BAR ════════════════════════ -->
+  <div class="announcement-bar">
+    <span class="announcement-icon">💐</span>
+    <span>Entrega especial para o Dia das Mães — Peça já e garanta a data!</span>
+    <span class="announcement-icon">💐</span>
+  </div>
+
+  <!-- ════════════════════════ HEADER ════════════════════════ -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">🌹</span>
+        <span class="logo-text">Cestas<em>Amor</em></span>
+      </div>
+      <nav class="nav">
+        <a href="#cestas">Cestas</a>
+        <a href="#itens">O que contém</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#cestas" class="btn-header">Comprar Agora</a>
+    </div>
+  </header>
+
+  <!-- ════════════════════════ HERO ════════════════════════ -->
+  <section class="hero">
+    <div class="hero-petals" aria-hidden="true">
+      <span class="petal p1">🌸</span>
+      <span class="petal p2">🌷</span>
+      <span class="petal p3">🌹</span>
+      <span class="petal p4">🌸</span>
+      <span class="petal p5">🌷</span>
+      <span class="petal p6">🌹</span>
+      <span class="petal p7">🌸</span>
+      <span class="petal p8">🌷</span>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">✨ Oferta Especial Dia das Mães</p>
+      <h1 class="hero-title reveal">
+        Um presente tão<br />
+        <em>especial</em> quanto ela
+      </h1>
+      <p class="hero-subtitle reveal">
+        Cestas artesanais com flores, pães frescos, guloseimas e muito amor —<br />
+        entregue com todo o cuidado que sua mãe merece.
+      </p>
+
+      <!-- Countdown -->
+      <div class="countdown-wrapper reveal">
+        <p class="countdown-label">⏰ Dia das Mães em:</p>
+        <div class="countdown" id="countdown">
+          <div class="countdown-block"><span id="cd-days">00</span><small>dias</small></div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-block"><span id="cd-hours">00</span><small>horas</small></div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-block"><span id="cd-mins">00</span><small>min</small></div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-block"><span id="cd-secs">00</span><small>seg</small></div>
+        </div>
+      </div>
+
+      <div class="hero-cta reveal">
+        <a href="#cestas" class="btn-primary btn-pulse">Ver Cestas 🎁</a>
+        <a href="#itens" class="btn-ghost">O que tem na cesta?</a>
+      </div>
+
+      <div class="hero-trust reveal">
+        <span>⭐⭐⭐⭐⭐ +500 mães presenteadas</span>
+        <span>•</span>
+        <span>🚚 Entrega garantida</span>
+        <span>•</span>
+        <span>💳 PIX à vista</span>
+      </div>
+    </div>
+
+    <div class="hero-image reveal-right">
+      <div class="hero-img-wrapper">
+        <img src="imagem_dia_das_maes.jpg" alt="Cesta Dia das Mães" />
+        <div class="hero-badge">
+          <span class="badge-text">A partir de</span>
+          <span class="badge-price">R$49,99</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ SOCIAL PROOF STRIP ════════════════════════ -->
+  <div class="proof-strip">
+    <div class="proof-strip-inner">
+      <div class="proof-item"><i class="fa-solid fa-heart"></i> +500 cestas entregues</div>
+      <div class="proof-divider">|</div>
+      <div class="proof-item"><i class="fa-solid fa-star"></i> 4.9/5 de avaliação</div>
+      <div class="proof-divider">|</div>
+      <div class="proof-item"><i class="fa-solid fa-truck-fast"></i> Entrega no mesmo dia</div>
+      <div class="proof-divider">|</div>
+      <div class="proof-item"><i class="fa-solid fa-shield-halved"></i> Pagamento 100% seguro</div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════ O QUE TEM NA CESTA ════════════════════════ -->
+  <section class="itens-section" id="itens">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow reveal">🌷 Feito com carinho</p>
+        <h2 class="section-title reveal">O que tem em cada cesta?</h2>
+        <p class="section-subtitle reveal">Cada item selecionado com muito amor para fazer o dia dela ainda mais especial</p>
+      </div>
+
+      <div class="itens-grid">
+        <!-- Item 1 -->
+        <div class="item-card reveal">
+          <div class="item-img"><img src="buque_de_rosa.jpg" alt="Buquê de Flores" /></div>
+          <div class="item-body">
+            <h3>🌹 Buquê de Flores Frescas</h3>
+            <p>Rosas vermelhas selecionadas, embaladas com elegância e fita personalizada.</p>
+          </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="item-card reveal">
+          <div class="item-img"><img src="urso_de_pelucia.jpg" alt="Urso de Pelúcia" /></div>
+          <div class="item-body">
+            <h3>🧸 Urso de Pelúcia</h3>
+            <p>Fofinho e cheio de amor, o companheiro perfeito para a sua mãe.</p>
+          </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="item-card reveal">
+          <div class="item-img"><img src="p%C3%A3o_e_croissant.jpg" alt="Pães e Croissant" onerror="this.src='bolo_caseiro.jpg'" /></div>
+          <div class="item-body">
+            <h3>🥐 Pães, Bolo & Croissant</h3>
+            <p>Pãezinhos artesanais e croissants fresquinhos para um café da manhã inesquecível.</p>
+          </div>
+        </div>
+        <!-- Item 4 -->
+        <div class="item-card reveal">
+          <div class="item-img"><img src="suco_de_laranja.jpg" alt="Suco de Laranja" /></div>
+          <div class="item-body">
+            <h3>🍊 Suco de Laranja Natural</h3>
+            <p>100% natural, integral e gelado. O acompanhamento perfeito para o café.</p>
+          </div>
+        </div>
+        <!-- Item 5 -->
+        <div class="item-card reveal">
+          <div class="item-img"><img src="iogurte_com_granola.jpg" alt="Iogurte com Granola" /></div>
+          <div class="item-body">
+            <h3>🍓 Iogurte, Granola & Frutas</h3>
+            <p>Combinação saudável e deliciosa para começar o dia com leveza e sabor.</p>
+          </div>
+        </div>
+        <!-- Item 6 -->
+        <div class="item-card reveal">
+          <div class="item-img"><img src="queijo_com_geleia.jpg" alt="Queijo com Geleia" /></div>
+          <div class="item-body">
+            <h3>🧀 Queijo, Geleia & Manteiga</h3>
+            <p>Combinação sofisticada para um café da manhã digno de rainha.</p>
+          </div>
+        </div>
+        <!-- Item 7 -->
+        <div class="item-card reveal">
+          <div class="item-img"><img src="caneca_personalizada.jpg" alt="Caneca Personalizada" /></div>
+          <div class="item-body">
+            <h3>☕ Caneca Personalizada</h3>
+            <p>"Mãe, eu amo você!" — uma lembrança para guardar para sempre.</p>
+          </div>
+        </div>
+        <!-- Item 8 -->
+        <div class="item-card reveal">
+          <div class="item-img"><img src="Frutas_frescas.jpg" alt="Frutas Frescas" /></div>
+          <div class="item-body">
+            <h3>🍇 Frutas Frescas Selecionadas</h3>
+            <p>Frutas da época, coloridas e fresquinhas, para completar o presente.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ CESTAS / PRODUTOS ════════════════════════ -->
+  <section class="cestas-section" id="cestas">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow reveal">🎁 Escolha o presente perfeito</p>
+        <h2 class="section-title reveal">Nossas Cestas</h2>
+        <p class="section-subtitle reveal">Quanto mais amor, mais completa a cesta!</p>
+      </div>
+
+      <div class="produtos-grid">
+
+        <!-- ══ CESTA BÁSICA ══ -->
+        <div class="produto-card reveal" data-price="49.99" data-name="Cesta Básica Dia das Mães" data-tier="basica">
+          <div class="produto-img">
+            <img src="imagem_dia_das_maes.jpg" alt="Cesta Básica" />
+            <div class="produto-tag">Mais vendida</div>
+          </div>
+          <div class="produto-body">
+            <h3 class="produto-nome">Cesta Básica</h3>
+            <p class="produto-desc">O presente completo para quem merece todo o seu amor!</p>
+            <ul class="produto-itens">
+              <li>✅ Buquê de flores frescas</li>
+              <li>✅ Urso de pelúcia</li>
+              <li>✅ Pães, bolo e croissant</li>
+              <li>✅ Suco de laranja natural</li>
+              <li>✅ Iogurte, granola e frutas</li>
+              <li>✅ Queijo, geleia e manteiga</li>
+              <li>✅ Caneca personalizada</li>
+              <li>✅ Embalagem para presente</li>
+            </ul>
+            <div class="produto-preco">
+              <span class="preco-de">R$79,99</span>
+              <span class="preco-por">R$49,99</span>
+              <span class="preco-badge">37% OFF</span>
+            </div>
+            <button class="btn-comprar" onclick="openCheckout('49.99', 'Cesta Básica Dia das Mães')">
+              Comprar com PIX 💳
+            </button>
+            <p class="produto-parcelas">PIX à vista • Entrega garantida</p>
+          </div>
+        </div>
+
+        <!-- ══ CESTA PREMIUM (DESTAQUE) ══ -->
+        <div class="produto-card produto-destaque reveal" data-price="109.99" data-name="Cesta Premium Dia das Mães" data-tier="premium">
+          <div class="destaque-ribbon">⭐ Mais Completa</div>
+          <div class="produto-img">
+            <img src="foto_com_valor_alterado.jpg" alt="Cesta Premium" />
+            <div class="produto-tag tag-premium">Premium</div>
+          </div>
+          <div class="produto-body">
+            <h3 class="produto-nome">Cesta Premium</h3>
+            <p class="produto-desc">Para quem quer demonstrar todo o amor que sente!</p>
+            <ul class="produto-itens">
+              <li>✅ <strong>Buquê especial de rosas vermelhas</strong></li>
+              <li>✅ <strong>Urso de pelúcia grande</strong></li>
+              <li>✅ Pães, bolo e croissant</li>
+              <li>✅ Suco de laranja natural</li>
+              <li>✅ Iogurte, granola e frutas premium</li>
+              <li>✅ Queijo, geleia gourmet e manteiga</li>
+              <li>✅ <strong>Caneca exclusiva + cartão manuscrito</strong></li>
+              <li>✅ <strong>Embalagem premium com laço</strong></li>
+              <li>✅ <strong>Chocolates finos</strong></li>
+            </ul>
+            <div class="produto-preco">
+              <span class="preco-de">R$159,99</span>
+              <span class="preco-por">R$109,99</span>
+              <span class="preco-badge">31% OFF</span>
+            </div>
+            <button class="btn-comprar btn-comprar-destaque" onclick="openCheckout('109.99', 'Cesta Premium Dia das Mães')">
+              Comprar com PIX 💳
+            </button>
+            <p class="produto-parcelas">PIX à vista • Entrega garantida</p>
+          </div>
+        </div>
+
+        <!-- ══ CESTA LUXO (UPSELL) ══ -->
+        <div class="produto-card reveal" data-price="189.99" data-name="Cesta Luxo Dia das Mães" data-tier="luxo">
+          <div class="produto-img">
+            <div class="luxo-placeholder">
+              <span>👑</span>
+              <p>Cesta Luxo</p>
+            </div>
+            <div class="produto-tag tag-luxo">Exclusiva</div>
+          </div>
+          <div class="produto-body">
+            <h3 class="produto-nome">Cesta Luxo 👑</h3>
+            <p class="produto-desc">A experiência mais completa e sofisticada para a sua mãe!</p>
+            <ul class="produto-itens">
+              <li>✅ <strong>Buquê premium 12 rosas importadas</strong></li>
+              <li>✅ <strong>Urso de pelúcia gigante</strong></li>
+              <li>✅ <strong>Bolo artesanal personalizado</strong></li>
+              <li>✅ Pães, croissants e brioches</li>
+              <li>✅ Suco de laranja + vitamina de frutas</li>
+              <li>✅ Bowl gourmet de iogurte, granola e frutas</li>
+              <li>✅ Tábua de queijos & geleias importadas</li>
+              <li>✅ <strong>Caneca + álbum de fotos personalizado</strong></li>
+              <li>✅ <strong>Caixa luxo com laço + cartão premium</strong></li>
+              <li>✅ <strong>Taça de espumante</strong></li>
+            </ul>
+            <div class="produto-preco">
+              <span class="preco-de">R$269,99</span>
+              <span class="preco-por">R$189,99</span>
+              <span class="preco-badge">30% OFF</span>
+            </div>
+            <button class="btn-comprar" onclick="openCheckout('189.99', 'Cesta Luxo Dia das Mães')">
+              Comprar com PIX 💳
+            </button>
+            <p class="produto-parcelas">PIX à vista • Entrega garantida</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Upsell strip -->
+      <div class="upsell-strip reveal">
+        <div class="upsell-content">
+          <span class="upsell-icon">💡</span>
+          <p><strong>Dica:</strong> 87% dos clientes que compraram a Cesta Básica voltaram para nos contar que se arrependeram de não ter escolhido a Premium. Faça o upgrade e surpreenda ainda mais! 💝</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ DEPOIMENTOS ════════════════════════ -->
+  <section class="depoimentos-section" id="depoimentos">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow reveal">💬 Histórias reais</p>
+        <h2 class="section-title reveal">O que as famílias dizem</h2>
+      </div>
+
+      <div class="depoimentos-grid">
+        <div class="depoimento-card reveal">
+          <div class="dep-stars">⭐⭐⭐⭐⭐</div>
+          <p class="dep-texto">"Minha mãe chorou de emoção quando recebeu a cesta! A apresentação é linda demais, o buquê era lindo e tudo muito fresco. Super recomendo!"</p>
+          <div class="dep-autor">
+            <div class="dep-avatar">A</div>
+            <div>
+              <strong>Ana Paula M.</strong>
+              <span>São Paulo, SP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento-card reveal">
+          <div class="dep-stars">⭐⭐⭐⭐⭐</div>
+          <p class="dep-texto">"Comprei a Cesta Premium e valeu cada centavo. Entregaram no horário certinho, bem embalada e com um cartão super caprichado. Minha mãe amou!"</p>
+          <div class="dep-autor">
+            <div class="dep-avatar">R</div>
+            <div>
+              <strong>Ricardo F.</strong>
+              <span>Campinas, SP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento-card reveal">
+          <div class="dep-stars">⭐⭐⭐⭐⭐</div>
+          <p class="dep-texto">"Fiz surpresa para a minha sogra e ela disse que foi o presente mais bonito que já recebeu. A caneca personalizada foi o detalhe que fez toda a diferença 🥰"</p>
+          <div class="dep-autor">
+            <div class="dep-avatar">C</div>
+            <div>
+              <strong>Camila T.</strong>
+              <span>Santos, SP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ FAQ ════════════════════════ -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow reveal">❓ Tire suas dúvidas</p>
+        <h2 class="section-title reveal">Perguntas Frequentes</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-pergunta" onclick="toggleFaq(this)">
+            <span>Como funciona a entrega?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-resposta">
+            <p>Entregamos no mesmo dia para pedidos realizados até as 14h. Para datas específicas, recomendamos realizar o pedido com pelo menos 24h de antecedência. A entrega é feita por motoboy em embalagem especial.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-pergunta" onclick="toggleFaq(this)">
+            <span>Posso personalizar a mensagem do cartão?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-resposta">
+            <p>Sim! Após o pagamento, você receberá uma mensagem no WhatsApp para nos enviar o texto que deseja no cartão. Nossa equipe escreve à mão com muito carinho.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-pergunta" onclick="toggleFaq(this)">
+            <span>O pagamento via PIX é seguro?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-resposta">
+            <p>Totalmente! Utilizamos a plataforma Vexopay, certificada pelo Banco Central, com criptografia de ponta a ponta. O QR Code PIX é gerado na hora e expira em 30 minutos.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-pergunta" onclick="toggleFaq(this)">
+            <span>E se eu precisar cancelar ou alterar?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-resposta">
+            <p>Entre em contato pelo WhatsApp em até 2 horas após o pedido. Após o início do preparo não é possível cancelar, mas fazemos tudo para atender da melhor forma.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-pergunta" onclick="toggleFaq(this)">
+            <span>Qual a área de entrega?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-resposta">
+            <p>Atendemos toda a região metropolitana. Entre em contato pelo WhatsApp informando o CEP para confirmarmos disponibilidade e taxa de entrega.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ CTA FINAL ════════════════════════ -->
+  <section class="cta-section">
+    <div class="cta-petals" aria-hidden="true">
+      <span>🌸</span><span>🌷</span><span>🌹</span><span>🌸</span><span>🌷</span>
+    </div>
+    <div class="container">
+      <div class="cta-content reveal">
+        <h2>Não deixe esse dia passar em branco! 💐</h2>
+        <p>Sua mãe merece se sentir a pessoa mais amada do mundo. Faça isso acontecer.</p>
+        <a href="#cestas" class="btn-primary btn-pulse btn-large">Escolher Minha Cesta 🎁</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ FOOTER ════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-icon">🌹</span>
+          <span class="logo-text">Cestas<em>Amor</em></span>
+          <p>Presentes feitos com amor para quem você mais ama.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#cestas">Cestas</a>
+          <a href="#itens">O que contém</a>
+          <a href="#depoimentos">Depoimentos</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+      </div>
+      <p class="footer-copy">© 2025 CestasAmor · Feito com 💗 · Pagamento seguro via PIX</p>
+    </div>
+  </footer>
+
+  <!-- ════════════════════════ WHATSAPP FAB ════════════════════════ -->
+  <a href="https://wa.me/5511999999999?text=Olá!%20Quero%20saber%20mais%20sobre%20as%20cestas%20do%20Dia%20das%20Mães!" 
+     class="whatsapp-fab" target="_blank" rel="noopener" title="Falar no WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="fab-tooltip">Falar no WhatsApp</span>
+  </a>
+
+  <!-- ════════════════════════ CHECKOUT MODAL ════════════════════════ -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+    <div class="modal" id="checkoutModal">
+
+      <!-- Step 1: Dados do comprador -->
+      <div class="modal-step" id="step1">
+        <button class="modal-close" onclick="closeCheckout()">×</button>
+        <div class="modal-header">
+          <h3>💐 Finalizar Compra</h3>
+          <p id="modal-produto-nome">Cesta Dia das Mães</p>
+        </div>
+
+        <div class="modal-body">
+          <div class="modal-preco-display">
+            <span>Total:</span>
+            <strong id="modal-preco-display">R$49,99</strong>
+          </div>
+
+          <!-- Upsell no modal -->
+          <div class="modal-upsell" id="modalUpsell">
+            <div class="upsell-card" id="upsellCard">
+              <div class="upsell-card-inner">
+                <span class="upsell-emoji">⬆️</span>
+                <div class="upsell-text">
+                  <strong id="upsellTitle">Faça o upgrade!</strong>
+                  <p id="upsellDesc">Adicione mais amor por apenas R$60 a mais</p>
+                </div>
+                <button class="btn-upsell" id="upsellBtn" onclick="applyUpsell()">Adicionar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="payerName">Seu nome completo</label>
+            <input type="text" id="payerName" placeholder="Ex: João Silva" />
+          </div>
+          <div class="form-group">
+            <label for="payerDoc">CPF (somente números)</label>
+            <input type="text" id="payerDoc" placeholder="Ex: 12345678909" maxlength="11" />
+          </div>
+          <div class="form-group">
+            <label for="payerPhone">WhatsApp para confirmação</label>
+            <input type="text" id="payerPhone" placeholder="Ex: 11999999999" maxlength="11" />
+          </div>
+
+          <div id="formError" class="form-error" style="display:none;"></div>
+
+          <button class="btn-gerar-pix" id="btnGerarPix" onclick="gerarPix()">
+            <i class="fa-brands fa-pix"></i> Gerar PIX
+          </button>
+        </div>
+      </div>
+
+      <!-- Step 2: QR Code PIX -->
+      <div class="modal-step" id="step2" style="display:none;">
+        <button class="modal-close" onclick="closeCheckout()">×</button>
+        <div class="modal-header">
+          <h3>✅ PIX Gerado!</h3>
+          <p>Escaneie o QR Code ou copie o código abaixo</p>
+        </div>
+        <div class="modal-body">
+          <div class="pix-timer">
+            <i class="fa-solid fa-clock"></i>
+            Expira em: <strong id="pixTimer">30:00</strong>
+          </div>
+
+          <div class="qr-wrapper">
+            <img id="qrCodeImg" src="" alt="QR Code PIX" />
+          </div>
+
+          <div class="pix-copy-wrapper">
+            <p class="pix-copy-label">Código Copia e Cola:</p>
+            <div class="pix-copy-box">
+              <code id="pixCopyCode"></code>
+              <button class="btn-copy" onclick="copyPixCode()">
+                <i class="fa-solid fa-copy"></i> Copiar
+              </button>
+            </div>
+          </div>
+
+          <div class="pix-status-wrapper">
+            <div class="pix-status" id="pixStatus">
+              <div class="pix-spinner"></div>
+              <span>Aguardando pagamento...</span>
+            </div>
+          </div>
+
+          <p class="pix-instructions">
+            📲 Abra o app do seu banco → PIX → Ler QR Code ou Copia e Cola<br />
+            💬 Após o pagamento você receberá a confirmação no WhatsApp!
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 3: Confirmação -->
+      <div class="modal-step" id="step3" style="display:none;">
+        <div class="modal-header">
+          <div class="success-icon">✅</div>
+          <h3>Pagamento Confirmado!</h3>
+          <p>Seu pedido foi recebido com sucesso 🎉</p>
+        </div>
+        <div class="modal-body">
+          <div class="success-info">
+            <p>🎁 Sua cesta está sendo preparada com muito amor!</p>
+            <p>📲 Em breve você receberá uma mensagem no WhatsApp com todos os detalhes da entrega.</p>
+            <p>💐 Obrigado por escolher a CestasAmor. Sua mãe vai adorar!</p>
+          </div>
+          <button class="btn-primary" onclick="closeCheckout()" style="margin-top:1.5rem;width:100%;">Fechar</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
